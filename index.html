@@ -29,11 +29,11 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 nav{display:flex;gap:22px;flex-wrap:wrap}
 nav a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 0}
 nav a:hover,nav a:focus-visible{color:var(--red)}
-@media(max-width:640px){nav{display:none}}
+@media(max-width:640px){nav{gap:16px}nav a.opt{display:none}}
 </style>
 <header><div class="wrap">
 <a class="mark" href="#top">Nuggets <span>&amp;</span> Pearls</a>
-<nav><a href="#idea">The idea</a><a href="#how">How it works</a><a href="#table">The table</a><a href="#join">Pull up a chair</a></nav>
+<nav><a class="opt" href="#idea">The idea</a><a class="opt" href="#how">How it works</a><a href="team.html">The team</a><a href="#join">Pull up a chair</a></nav>
 </div></header>
 
 <style>
@@ -142,6 +142,7 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 <h2>Legends <span class="nb">over 65.</span><em>Hosts <span class="nb">under 45.</span></em></h2>
 <p>Every guest is a legend from any field: film, television, music, sport and beyond. Across the table, hosts from three generations coming up behind them, in their 20s, 30s and 40s. Marc Sternberg sits at every table. Tierra “TT” Frost directs.</p>
 <p>Every host is an executive producer.<br>Every legend can be one&nbsp;too.</p>
+<p><a href="team.html" style="font-weight:700;color:var(--red)">Meet the team →</a></p>
 </div>
 <svg viewBox="0 0 520 420" role="img" aria-label="Seating plan: Marc and the legend on one side of the table, hosts in their 20s, 30s and 40s on the other">
 <rect x="60" y="140" width="400" height="140" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="4"/>
