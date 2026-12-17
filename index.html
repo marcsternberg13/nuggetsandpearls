@@ -11,7 +11,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Courier Prime','Courier New',monospace;overflow-x:clip}
-h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:.92;margin:0;letter-spacing:.01em}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:.92;margin:0;letter-spacing:.01em;text-wrap:balance}
+p,li,span{text-wrap:pretty}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
 a{color:inherit}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -50,14 +51,16 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 .ticket .dash{border-top:3px dashed var(--line);margin:10px 0}
 .ticket b{font-weight:700}
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.ticket{transform:rotate(1deg);margin:8px 6px 0 0}}
+@media(max-width:480px){.ticket{font-size:15px;padding:20px 18px}}
+.nb{white-space:nowrap}
 </style>
 <section class="hero" id="top"><div class="wrap">
 <div>
 <h1>Nuggets<br><span>&amp;</span> Pearls</h1>
-<p class="strip">★ 1 Legend · 20 Minutes · 1 Question per host ★</p>
-<p class="tag">Celebrity wisdom, access and stories. Served casual.</p>
+<p class="strip"><span class="nb">★ 1 Legend ·</span> <span class="nb">20 Minutes ·</span> <span class="nb">1 Question per host ★</span></p>
+<p class="tag">Celebrity wisdom, access and stories. Served&nbsp;casual.</p>
 <a class="btn" href="#join">Pull up a chair</a>
-<p class="status">A web series in development · Los Angeles · Son of a Botanist Productions</p>
+<p class="status">A web series in development · Los&nbsp;Angeles · Son of a Botanist&nbsp;Productions</p>
 </div>
 <div class="ticket" role="img" aria-label="A diner order ticket listing the show's format">
 <div class="tl"><b>No. 001</b><b>Table 5</b></div>
@@ -79,7 +82,7 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 .idea p{max-width:62ch;font-size:18px;margin:32px 0 0}
 </style>
 <section class="idea" id="idea"><div class="wrap">
-<h2>Twenty minutes with a legend.<em>At the table where they were still nobody.</em></h2>
+<h2>Twenty minutes with a&nbsp;legend.<em>At the table where they were still nobody.</em></h2>
 <p>Most celebrity interviews happen on a set, on a press tour, about the thing being promoted. We go the other way. A legend goes back to the diner, pub or coffee shop that mattered before the fame, and the next generation sits down across from them. Short enough that the busiest people in the world can say yes. Personal enough that they want to.</p>
 </div></section>
 
@@ -136,17 +139,17 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 </style>
 <section class="tbl" id="table"><div class="wrap">
 <div>
-<h2>Legends over 65.<em>Hosts under 45.</em></h2>
+<h2>Legends <span class="nb">over 65.</span><em>Hosts <span class="nb">under 45.</span></em></h2>
 <p>Every guest is a legend from any field: film, television, music, sport and beyond. Across the table, hosts from three generations coming up behind them, in their 20s, 30s and 40s. Marc Sternberg sits at every table. Tierra “TT” Frost directs.</p>
-<p>Every host is an executive producer. Every legend can be one too.</p>
+<p>Every host is an executive producer.<br>Every legend can be one&nbsp;too.</p>
 </div>
 <svg viewBox="0 0 520 420" role="img" aria-label="Seating plan: Marc and the legend on one side of the table, hosts in their 20s, 30s and 40s on the other">
 <rect x="60" y="140" width="400" height="140" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="4"/>
 <line x1="80" y1="210" x2="440" y2="210" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8"/>
 <text x="260" y="200" text-anchor="middle" font-size="18">TABLE 5</text>
 <text x="260" y="238" text-anchor="middle" font-size="15" opacity=".75">coffee · pie · 20 minutes</text>
-<g><rect x="120" y="40" width="110" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/><text x="175" y="90" text-anchor="middle" font-size="24">MARC</text></g>
-<g><rect x="290" y="40" width="110" height="80" fill="var(--red)" stroke="var(--line)" stroke-width="4"/><text x="345" y="94" text-anchor="middle" font-size="40" class="big" style="fill:#FFFDF8">★ LEGEND</text></g>
+<g><rect x="90" y="40" width="130" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/><text x="155" y="90" text-anchor="middle" font-size="24">MARC</text></g>
+<g><rect x="260" y="40" width="190" height="80" fill="var(--red)" stroke="var(--line)" stroke-width="4"/><text x="355" y="94" text-anchor="middle" font-size="40" class="big" style="fill:#FFFDF8">★ LEGEND</text></g>
 <g><rect x="80" y="300" width="100" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/><text x="130" y="352" text-anchor="middle" font-size="40" class="big">20s</text></g>
 <g><rect x="210" y="300" width="100" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/><text x="260" y="352" text-anchor="middle" font-size="40" class="big">30s</text></g>
 <g><rect x="340" y="300" width="100" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/><text x="390" y="352" text-anchor="middle" font-size="40" class="big">40s</text></g>
@@ -188,7 +191,7 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 <div class="stub"><b>Ep. 2</b>Card from hosts + legend one</div><span class="arr">→</span>
 <div class="stub"><b>Ep. 3</b>Card from hosts + legend two</div>
 </div>
-<p class="end">Over a season, the legends end up asking each other. The card is the cliffhanger, the clip and the reason to come back.</p>
+<p class="end">Over a season, the legends end up asking each other. The&nbsp;card is the cliffhanger, the clip and the reason to come&nbsp;back.</p>
 </div></section>
 
 <style>
