@@ -18,6 +18,19 @@ p,li,span{text-wrap:pretty}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style id="shared-nav">
+header .wrap{gap:8px 20px;padding-top:6px;padding-bottom:6px}
+header nav{display:flex!important;gap:4px 20px;flex-wrap:wrap;align-items:center}
+header nav a{padding:8px 0}
+header nav a.go{background:var(--red);color:#FFFDF8;padding:8px 14px;border:2px solid var(--line)}
+header nav a.go:hover,header nav a.go:focus-visible{color:#FFFDF8;background:var(--ink)}
+@media(max-width:760px){header nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:18px;padding-bottom:4px;scrollbar-width:none}header nav a{flex:none}header nav::-webkit-scrollbar{display:none}}
+footer{padding:44px 0 36px}
+footer .wrap{gap:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:15px}
+footer nav a{text-decoration:none;font-weight:700}
+footer nav a:hover,footer nav a:focus-visible{text-decoration:underline}
+</style>
 </head>
 <body>
 
@@ -33,7 +46,7 @@ nav a:hover,nav a:focus-visible,nav a[aria-current]{color:var(--red)}
 </style>
 <header><div class="wrap">
 <a class="mark" href="index.html">Nuggets <span>&amp;</span> Pearls</a>
-<nav><a class="opt" href="index.html#idea">The idea</a><a class="opt" href="index.html#how">How it works</a><a href="team.html" aria-current="page">The team</a><a href="index.html#join">Pull up a chair</a></nav>
+<nav aria-label="Main"><a href="team.html" aria-current="page">The team</a><a href="legends.html">Legends &amp; reps</a><a href="partners.html">Partners</a><a href="press.html">Press</a><a href="faq.html">FAQ</a><a href="episodes.html">Episodes</a><a class="go" href="index.html#join">Pull up a chair</a></nav>
 </div></header>
 
 <style>
@@ -126,7 +139,7 @@ footer a{font-weight:700}
 </style>
 <footer><div class="wrap">
 <div class="m">Nuggets &amp; Pearls</div>
-<div><p>www.nuggetsandpearls.com</p><p>A <a href="https://www.sonofabotanist.com">Son of a Botanist Productions</a> series · © 2026</p></div>
+<div><nav aria-label="Footer"><a href="index.html">The show</a><a href="team.html">The team</a><a href="legends.html">Legends &amp; reps</a><a href="partners.html">Partners</a><a href="press.html">Press</a><a href="faq.html">FAQ</a><a href="episodes.html">Episodes</a></nav><p>www.nuggetsandpearls.com</p><p>A <a href="https://www.sonofabotanist.com">Son of a Botanist Productions</a> series · © 2026</p></div>
 </div></footer>
 
 </body>
